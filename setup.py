@@ -1,6 +1,5 @@
 import os
 
-# Definisi semua file dan isinya
 files_content = {
     "README.md": """# LSI-Contest-2027-CNN-XC7S25
 
@@ -204,12 +203,14 @@ Filtered CIFAR-10: Cat (0), Dog (1), Deer (2), Horse (3).
 """
 }
 
-# Script untuk membuat folder dan file
 print("🚀 Memulai pembuatan struktur project...")
 for filepath, content in files_content.items():
-    os.makedirs(os.path.dirname(filepath), exist_ok=True)
+    dir_name = os.path.dirname(filepath)
+    # FIX: Hanya buat folder jika filepath memiliki direktori (bukan root)
+    if dir_name:
+        os.makedirs(dir_name, exist_ok=True)
     with open(filepath, 'w', encoding='utf-8') as f:
         f.write(content)
     print(f"✅ Berhasil membuat: {filepath}")
 
-print("\n🎉 Selesai! Semua file sudah terbuat. Silakan jalankan git add, commit, dan push.")
+print("\n🎉 Selesai! Semua file sudah terbuat.")
