@@ -23,8 +23,8 @@ Implement a Convolutional Neural Network (CNN) on the **AMD Spartan-7 XC7S25CSGA
 
 ## 👥 Team
 - Rainer Zaviere Raffi — 101022300061
-- [Member 2] — [Student ID]
-- [Member 3] — [Student ID]
+- Annisa Ririen Nasyifa Lenggogeny — 101022330123
+- Thomas Aquinas Nathaniel — 101022330145
 
 ## 📜 License
 MIT License — see [LICENSE](LICENSE) for details.
